@@ -1,0 +1,39 @@
+{% seo %}
+<style>
+    .main {
+        background-image: url("{{ site.url }}/assets/bg.svg");
+        background-repeat: repeat-y;
+        background-size: 100%;
+    }
+    .post-content {
+        background-color: #00000000;
+    }
+    .post-card:hover {
+            box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.2);
+            transform: scale(1.05);
+    }
+    .flex-container {
+        display: flex;
+        gap: 18px; /* Spacing between child divs */
+        padding: 20px;
+        justify-content: flex-start; /* Alignment along the horizontal axis */
+        align-items: center; /* Alignment along the vertical axis */
+        flex-wrap: wrap; /* Allows items to wrap onto multiple lines if needed */
+    }
+
+    .flex-item {
+        display: block;
+        flex: 1; /* Allows divs to grow and shrink equally */
+        min-width: 100px;
+        padding: 20px;
+        background-color: #183248;
+        border: 6px solid #7feaca;
+        text-align: center;
+        border-radius: 25px;
+        transition: 0.3s;
+    }
+    .flex-item:hover {
+            box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.2);
+            transform: scale(1.08);
+    }
+</style>

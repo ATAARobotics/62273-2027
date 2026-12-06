@@ -1,0 +1,9 @@
+- title: Email
+  url: mailto:fll62273@ataarobotics.ca
+  icon: fas fa-envelope
+- title: ATAA
+  url: https://ataarobotics.ca
+  icon: fas fa-wrench
+- title: GitHub
+  url: https://github.com/exampleexampleexample
+  icon: fab fa-github

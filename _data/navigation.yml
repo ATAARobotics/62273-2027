@@ -1,0 +1,10 @@
+- title: Home
+  url: /
+- title: About
+  url: /about/
+- title: Archive
+  url: /archive/
+- title: Posts by Tags
+  url: /tags/
+- title: Milestones
+  url: /milestones/
